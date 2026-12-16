@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Manav Arora</title>
+<meta name="description" content="Conferences and workshops attended by Manav Arora, undergraduate at NJIT studying computer science and applied mathematics.">
+<link rel="canonical" href="https://aroramanav.com/events.html">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="brand" href="index.html">Manav Arora</a>
+    <a href="index.html">about</a>
+    <a href="research.html">research</a>
+    <a href="events.html" aria-current="page">events</a>
+    <a href="contact.html">contact</a>
+    <button id="theme-toggle" aria-label="Toggle dark mode"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M6.2 1.2a7 7 0 1 0 8.6 9.1A6.2 6.2 0 0 1 6.2 1.2z"/></svg></button>
+  </nav>
+</header>
+
+<main>
+  <h1>Events</h1>
+
+  <h2>2026</h2>
+  <ul class="events">
+    <li><a href="https://www.nitmb.org/event/nitmb-scientific-focus-theory-and-mathematics-in-neuroscience-probabilistic-inference-in-neuroscience-workshop/">Theory and Mathematics in Neuroscience – Probabilistic Inference in Neuroscience</a>, NITMB, Chicago</li>
+    <li><a href="https://siamnnp2026.sciencesconf.org/">SIAM-NNP 2026</a>, Rutgers University</li>
+    <li><a href="https://legacy.slmath.org/workshops/1183">Motivic Homotopy Theory: Connections and Applications</a>, SLMath, Berkeley</li>
+    <li><a href="https://events.mcs.cmu.edu/materials-science-frontiers-2026/">Frontiers of Mathematical and Computational Aspects of Materials Science</a>, Carnegie Mellon University</li>
+    <li><a href="https://sites.google.com/view/msdtga-2026/home">Mathematical Structure in Data: Topology, Geometry, and Applications</a>, Penn State</li>
+    <li><a href="https://news.njit.edu/innovation-invention-and-impact-njit-undergrads-present-summer-research">Undergraduate Summer Research and Innovation Symposium</a>, NJIT</li>
+    <li><a href="https://www.siam.org/conferences-events/past-event-archive/an26/">SIAM Annual Meeting 2026</a>, Cleveland</li>
+    <li><a href="https://www.umass.edu/physics/events/umass-undergraduate-soft-matter-summer-school">Undergraduate Summer School on Soft Matter Physics</a>, UMass Amherst</li>
+    <li><a href="https://sites.google.com/iu.edu/modelingtheinvisibleworkshop/">Modeling the Invisible</a>, Georgia State University</li>
+    <li><a href="https://news.njit.edu/dana-knox-research-showcase-highlights-student-research-real-world-reach">Dana Knox Research Showcase</a>, NJIT</li>
+    <li><a href="https://exploreai.njit.edu/">AI Exploration Day</a>, NJIT</li>
+    <li><a href="https://www.ncs20.com/">20th Northeast Complex Fluids and Soft Matter Workshop</a>, University of Pennsylvania</li>
+  </ul>
+
+  <h2>2025</h2>
+  <ul class="events">
+    <li><a href="https://siamnnp2025.sciencesconf.org/">SIAM-NNP 2025</a>, Penn State</li>
+  </ul>
+</main>
+
+<footer><p>© 2026 Manav Arora</p></footer>
+
+<script>
+const root = document.documentElement;
+const prefersDark = matchMedia('(prefers-color-scheme: dark)');
+document.getElementById('theme-toggle').addEventListener('click', () => {
+  const current = root.getAttribute('data-theme') || (prefersDark.matches ? 'dark' : 'light');
+  const next = current === 'dark' ? 'light' : 'dark';
+  root.setAttribute('data-theme', next);
+  try { localStorage.setItem('theme', next); } catch (e) {}
+});
+</script>
+
+</body>
+</html>
