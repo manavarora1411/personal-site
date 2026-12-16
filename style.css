@@ -56,7 +56,7 @@ nav {
 }
 nav a { color: var(--fg); font-weight: 300; }
 nav a[aria-current] { font-weight: 400; }
-nav .brand { margin-right: auto; font-weight: 400; }
+nav .brand { margin-right: auto; font-weight: 400; white-space: nowrap; }
 #theme-toggle {
   display: flex;
   padding: 0.5rem;
@@ -85,6 +85,10 @@ address a { display: block; width: fit-content; color: var(--fg); }
 .links a { display: flex; color: var(--fg); }
 .links a:hover { color: var(--link); }
 
+.papers { margin: 0; padding-left: 1.125rem; list-style: square; }
+.papers li { margin-bottom: 0.75rem; }
+.papers a { white-space: nowrap; }
+
 footer {
   padding: 0.75rem 1rem;
   border-top: 1px solid var(--rule);
@@ -95,6 +99,7 @@ footer {
 footer p { margin: 0; }
 
 @media (max-width: 36rem) {
+  nav { gap: 0.625rem; font-size: 0.875rem; }
   main { padding-top: 2rem; }
   h1 { font-size: 2.125rem; }
   .profile { float: none; margin: 0 0 1.25rem; }
