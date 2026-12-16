@@ -81,7 +81,9 @@ address {
   font-style: normal;
 }
 address a { display: block; width: fit-content; color: var(--fg); }
-.links { display: flex; gap: 1.25rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.125rem; padding-top: 0.5rem; }
+.links a { display: flex; color: var(--fg); }
+.links a:hover { color: var(--link); }
 
 footer {
   padding: 0.75rem 1rem;
