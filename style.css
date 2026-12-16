@@ -105,15 +105,18 @@ footer p { margin: 0; }
   nav {
     flex-wrap: wrap;
     justify-content: flex-start;
-    gap: 0.125rem 1rem;
+    gap: 0.125rem 0.5rem;
     height: auto;
     padding-top: 0.75rem;
     padding-bottom: 0.75rem;
-    font-size: 0.9375rem;
+    font-size: 0.875rem;
   }
   nav .brand { flex-basis: 100%; }
-  #theme-toggle { margin-left: auto; }
+  #theme-toggle { margin-left: auto; margin-right: -0.25rem; padding: 0.25rem; }
   main { padding-top: 2rem; }
   h1 { font-size: 2.125rem; }
   .profile { float: none; margin: 0 0 1.25rem; }
+}
+@media (max-width: 22rem) {
+  nav { font-size: 0.8125rem; }
 }
