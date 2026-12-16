@@ -82,6 +82,7 @@ address {
   font-style: normal;
 }
 address p { margin: 0 0 0.75rem; }
+address span { display: block; }
 address a { display: block; width: fit-content; color: var(--fg); }
 .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.125rem; padding-top: 0.5rem; }
 .links a { display: flex; color: var(--fg); }
